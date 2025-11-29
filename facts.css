@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+body {
+  font-family: "Lexend", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('https://i.postimg.cc/NG1zTDsr/Your-paragraph-text.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  border-bottom: 2px solid grey;
+  background-color: rgba(255,255,255,0.9);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  text-decoration: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #0F1568;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  color: black;
+  transform: translateY(-3px);
+}
+
+header {
+  background-color: #8b2c2c;
+  padding: 10px 20px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  width: 180px;
+}
+
+.desktop-links {
+  display: flex;
+  gap: 15px;
+}
+
+.desktop-links a {
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.desktop-links a:hover {
+  color: #f5e6cc;
+  transform: translateY(-2px);
+}
+
+.phone-dropdown {
+  display: none;
+}
+
+.maincontent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.maincontent img {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.content h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.content a {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 18px;
+  color: #8b2c2c;
+  text-decoration: underline;
+
+}
+
+header a, .desktop-links a, .phone-dropdown .dropdown-item, .navbar a {
+  text-decoration: none;
+}
+
+footer {
+  background-color: #8b2c2c;
+  width: 100%;
+  padding: 15px 0;
+  text-align: center;
+  color: white;
+  margin-top: 40px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  font-size: 18px;
+}
+
+@media (max-width: 1024px) {
+  .maincontent {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .maincontent img {
+    max-width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-links {
+    display: none;
+  }
+  .phone-dropdown {
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .content h1 {
+    font-size: 28px;
+  }
+  .content p, .content a {
+    font-size: 16px;
+  }
+}

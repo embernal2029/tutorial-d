@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Stoke:wght@300;400&display=swap');
+
+body {
+  font-family: "Lexend", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #A6754B;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  border-bottom: 2px solid grey;
+  background-color: rgba(255,255,255,0.9);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #0F1568;
+  padding: 10px 15px;
+}
+
+.navbar a:hover {
+  color: black;
+}
+
+header {
+  background-color: #8b2c2c;
+  padding: 10px 20px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  width: 180px;
+}
+
+.desktop-links {
+  display: flex;
+  gap: 15px;
+}
+
+.desktop-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.desktop-links a:hover {
+  color: #f5e6cc;
+}
+
+.phone-dropdown {
+  display: none;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.page-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-family: "Stoke", serif;
+  font-weight: 300;
+  font-size: 2.5em;
+  color: white;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px; 
+}
+
+.location-card {
+  text-decoration: none;
+  color: inherit;
+  background-color: #BF8665;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.location-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.place {
+  padding: 15px;
+}
+
+.place h2 {
+  font-size: 1.2em;
+  margin: 0 0 5px 0;
+  color: #40342A;
+}
+
+.place .des {
+  font-weight: 500;
+  color: white;
+  font-size: 1em;
+}
+
+footer {
+  background-color: #8b2c2c;
+  width: 100%;
+  padding: 15px 0;
+  text-align: center;
+  color: white;
+  margin-top: 40px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .desktop-links {
+    display: none;
+  }
+  .phone-dropdown {
+    display: block;
+  }
+}
